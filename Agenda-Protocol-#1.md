@@ -95,13 +95,13 @@ Classes:
 
 
 §2 Conclusion/Summary
-We have a bit of a different view on the project (atleast beforehand)
-Gave up on clicker, chose building based
-Started gui prototyping on building based game
-Setup meetings times
-Talked about User Stories
-Decided to use Gradle and Libgdx for the project.
+* We have a bit of a different view on the project (atleast beforehand)
+* Gave up on clicker, chose building based
+* Started gui prototyping on building based game
+* Setup meetings times
+* Talked about User Stories
+* Decided to use Gradle and Libgdx for the project.
 
 TBC:
-Make RAD
-Make User Stories
+* Make RAD
+* Make User Stories
