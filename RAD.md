@@ -49,3 +49,12 @@ Our user stories can be found in the storyboard under the project tab in the git
 ![Domain Model](https://lh3.googleusercontent.com/HDLAlh3zcsAy7mm0gdEDdOTfLLpTqtxomgzNkqtMhJdyO8GHssemNdI-xsc8z6Ok81-g8MczUKogEFmcpdQQNaHXjrMPUM42SmG7gsZ9ZqHoQV6GX0fKfpQ1L6BX2Sk3yeO6ovJvVlKrTUDwdlWZrpTFYWziyn9ccnPpREf6Y1pBhXJBbYiuFW_GVsiITypGVHyRynbqxdUdGIzRaIX-VrcKsfKwq7JEhZUKN2bXT-nkDilLI5o435C3TASXyIzDPBocJ7KaodDqHcTkGxqPFUM5GvI_qnmh6tTGSacIjece7qkxkqFiHqkiV71Yq-XeGXmyM94AV_31V6cO1qm0H2MHyes8H_wARXTYYPDej_hvSit2Tt9WYUDfEVxpdKygP7s87XTPnDoB9iCcO0h9QEjMx6wJ5hVy_qG7UdkeZH5VUpWHYzyOGRqsdbhqxh8DJEkPvlZacHqX0PkmCxGGaqwwj2LoB4GeVh5KU7qoZdK7L3M6--JiYj3xgtSht6fykFciQpvyEHWpY6CfzbkYnl1J5-Edy0H0Jk88Pu-4AJhJfU1PUybQbSU8nhCr8IJeSEki_itw-sC5avuvPQpPt4ImvpJWzynFXfggLlt0I1GZm39jq9u8VqWRejv2IxuWXQG-8rz1on8v7oPPsv_7iAsxuPx2DrrmV38NTjP4g7ZOOq_DQC34ETDNFw=w960-h720-no)
 
 ### 3.1 Class responsibilities
+
+**Ashley: External framework.
+**AshleyFacade: A class that will be used for all communication with the Ashley framework.
+**Game: Class that contains main method and will initialize and run the entire project.
+**Component: Base class to all our components, a component is the class that holds only data, generally only a few variables, getters and setters.
+**Entity: Base class to all our entities, an entity simply holds together several components.
+**System: Base class to all our systems, a system either manipulates or uses the component data.  
+**AEntityFactory: An abstract class that will be the parent of all other entity factories. 
+**Factories: A package containing all our factories.
