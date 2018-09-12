@@ -10,7 +10,7 @@
 - [Requirements](#2-requirements)
    - [User Stories](#21-user-stories)
 - [Domain Model](#3-domain-model)
-   - [Class Responsibilities](#3.1-class-responsibilities)
+   - [Class Responsibilities](#31-class-responsibilities)
 
 ---
 
