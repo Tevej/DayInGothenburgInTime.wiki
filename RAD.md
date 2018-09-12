@@ -1,6 +1,14 @@
 # Requirements Analysis Document 
 # for tevej oopp project
 
+### Authors
+Theodor Angergård, Eric Carlsson, Erik Jergéus, Vidar Magnusson, Jacob Pedersen
+
+### Date
+12/9 - 2018
+
+### Version 1.0 
+
 ---
 
 ## Table of contents
