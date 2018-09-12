@@ -5,12 +5,12 @@
 
 ## Table of contents
 
-- [Introduction](#introduction)
-   - [Definitions, acronyms and abbreviations](#definitions,-acronyms-and-abbreviations)
-   - [Requirements](#requirements)
-   - [User Stories](#user-stories)
-- [Domain Model](#domain-model)
-   - [Class Responsibilities](#class-responsibilities)
+- [Introduction](#1-introduction)
+   - [Definitions, acronyms and abbreviations](#1.1-definitions,-acronyms-and-abbreviations)
+- [Requirements](#2-requirements)
+   - [User Stories](#2.1-user-stories)
+- [Domain Model](#3-domain-model)
+   - [Class Responsibilities](#3.1-class-responsibilities)
 
 ---
 
