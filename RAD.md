@@ -12,6 +12,8 @@
 
 ## 3 Domain model
 
+![Domain model](https://photos.google.com/share/AF1QipNIWgq5WeGjfnf3jYiM-RPSddlLlJGqnhEoZZdAH32G_LkmvCBmKaADkWdGIyTaYw?key=UFFxaUZ4a3pZYU94b1d6NmprbFZxMEJtZ1hpTDJn)
+
 ### 3.1 Class responsibilities
 
 ## 4 References
