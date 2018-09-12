@@ -6,9 +6,9 @@
 ## Table of contents
 
 - [Introduction](#1-introduction)
-   - [Definitions, acronyms and abbreviations](#1.1-definitions,-acronyms-and-abbreviations)
+   - [Definitions, acronyms and abbreviations](#11-definitions,-acronyms-and-abbreviations)
 - [Requirements](#2-requirements)
-   - [User Stories](#2.1-user-stories)
+   - [User Stories](#21-user-stories)
 - [Domain Model](#3-domain-model)
    - [Class Responsibilities](#3.1-class-responsibilities)
 
