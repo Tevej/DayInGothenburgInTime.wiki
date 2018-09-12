@@ -36,6 +36,10 @@ The project is a simulation/strategy game where the user can build buildings, ga
 
 Our user stories can be found in the storyboard under the project tab in the github repository.
 
+### 2.2 User Interface
+
+![Initial User Interface Sketch](https://photos.app.goo.gl/GarVpwcXs5BrMFbs9)
+
 ---
 
 ## 3 Domain model
