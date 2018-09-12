@@ -38,7 +38,7 @@ Our user stories can be found in the storyboard under the project tab in the git
 
 ### 2.2 User Interface
 
-![Initial User Interface Sketch](https://photos.app.goo.gl/GarVpwcXs5BrMFbs9)
+![Initial User Interface Sketch](https://photos.google.com/share/AF1QipM7JpQhvHsvfHgEUMZWH8BOAt52mv2vIFsI1ZGGR45FUnPr_p8k9vreg6PvYsSzZA/photo/AF1QipOO1mxj_ksmSnKwCBCL-pIoVJKH_qxpSwgtH6OJ?key=TkV1cWp2VGZiTVVhQnFvRk5Id2pWUTBuc3dtYW9R)
 
 ---
 
