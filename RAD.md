@@ -1,14 +1,34 @@
 # Requirements Analysis Document 
 # for tevej oopp project
 
+---
+
+## Table of contents
+
+- [Introduction](#introduction)
+   - [Definitions, acronyms and abbreviations](#definitions,-acronyms-and-abbreviations)
+   - [Requirements](#requirements)
+   - [User Stories](#user-stories)
+- [Domain Model](#domain-model)
+   - [Class Responsibilities](#class-responsibilities)
+
+---
+
 ## 1 Introduction 
+
+The project is a simulation/strategy game where the user can build buildings, gather resources and then use the resources to progress in the game. 
 
 ### 1.1 Definitions, acronyms and abbreviations
 
+---
 
 ## 2 Requirements
 
-### 2.1 
+### 2.1 User Stories
+
+Our user stories can be found in the main board under the project tab in the github repository.
+
+---
 
 ## 3 Domain model
 
