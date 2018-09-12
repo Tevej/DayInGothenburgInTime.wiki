@@ -34,7 +34,7 @@ The project is a simulation/strategy game where the user can build buildings, ga
 
 ### 2.1 User Stories
 
-Our user stories can be found in the main board under the project tab in the github repository.
+Our user stories can be found in the storyboard under the project tab in the github repository.
 
 ---
 
