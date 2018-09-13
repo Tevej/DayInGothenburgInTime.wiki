@@ -64,4 +64,4 @@ Our user stories can be found in the storyboard under the project tab in the git
 
 **AEntityFactory**: An abstract class that will be the parent of all other entity factories. 
 
-**Factories**: A package containing all our factories.
+**Factories**: A package containing all our entity factories (for example, BuildingEntityFactory).
