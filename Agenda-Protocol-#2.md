@@ -1,7 +1,7 @@
 Group: Tevej
 Date: 9/11
 Chair: Jacob Pedersen
-Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson
+Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Jacob Pedersen
 
 Erik Jergeus is absent because of sickness.
 
