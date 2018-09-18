@@ -51,7 +51,7 @@ Everybody is fine with Travis
 
 Let's use JUnit plugin for intelliJ, everybody agrees
 
-## Outcomes and assignments
+## Outcomes
 Decided name of project, (DIGIT) Day In Gothenburg In Time
 
 Design Model working time Wednesday 15-17, time is booked
@@ -69,6 +69,12 @@ We (vidde) use STAN
 We use travis
 
 We use JUnit
+
+## Assignments
+
+Vidde initializes Travis
+
+Many other people shall create user stories for project
 
 ### Stuff to ask our mentor next meeting:
 How do we structure tests in the format of creating user stories for everything
