@@ -53,8 +53,6 @@ Decided name of project, (DIGIT) Day In Gothenburg In Time
 
 Design Model working time Wednesday 15-17, time is booked
 
-_Pi's hand has been (pro/de)moted to Portals_
-
 We use Milestone system
 
 Branch name is in snake case
