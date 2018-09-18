@@ -69,3 +69,6 @@ We (vidde) use STAN
 We use travis
 
 We use JUnit
+
+### Stuff to ask our mentor next meeting:
+How do we structure tests in the format of creating user stories for everything
