@@ -68,5 +68,3 @@ We (vidde) use STAN
 We use travis
 
 We use JUnit
-
-## Stuff to ask our mentor next meeting:
