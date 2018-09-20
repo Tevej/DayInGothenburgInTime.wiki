@@ -34,8 +34,113 @@ The project is a simulation/strategy game where the user can build buildings, ga
 
 ### 2.1 User Stories
 
-Our user stories can be found in the storyboard under the project tab in the github repository.
+As a user, I want to be able to start the application:
+Acceptance Criteria:
+- [ ] Start the application.
 
+As a user, I want to be able to see the world:
+Acceptance Criteria:
+- [ ] Create the world.
+- [ ] Decide on world geography.
+- [ ] Create the world tiles.
+- [ ] Create Camera.
+- [ ] Create a rendering system.
+- [ ] See the world tiles.
+- - [ ] Display sprites on tiles.
+
+As a user, I want to be able to navigate the world
+Acceptance Criteria:
+- [ ] Use the keyboard to move the camera. 
+- - [ ] Create input system (with a hotkey)
+- - [ ] Update Camera with new position
+
+As a user, I want to see the resources in the world
+Acceptance Criteria:
+- [ ] Create resources
+- [ ] Place resources in the world
+- [ ] Display resources on the tiles
+- - [ ] Add resources to the rendering system
+- - [ ] Create sprites (or use some free assets from ze internets) for resources
+
+As a user I want buildings to exist.
+Acceptance Criteria:
+- [ ] Create buildings
+- [ ] Add buildings to rendering system
+- - [ ] Add sprites for buildings
+
+As a user, I want to be able to see a basic GUI.
+Acceptance Criteria:
+- [ ] Add support for basic GUI.
+
+As a user, I want to be able to use the mouse pointer for GUI interaction.
+Acceptance Criteria:
+- [ ] Create pointer (might be automatically created)
+- [ ] Add listener for pointer into the input system
+- - [ ] Convert the clicked pixel measurement from the listener, to which tile was clicked
+
+As a user, I want to build buildings
+Acceptance Criteria:
+- [ ] Choose a building to be placed.
+- - [ ] Make a temporary hotkey for building a specific building- [ ] Click on a tile to place the building.
+
+As a user, I want to have an inventory.
+Acceptance Criteria:
+- [ ] Add inventory.
+- [ ] Display the inventory in the GUI.
+- [ ] Add possibility for buildings/resources to add/remove resources from the inventory.
+
+As a user, I want to be able to gather resources.
+Acceptance Criteria:
+- [ ] Build Resource generating building
+- - [ ] Put resource into inventory
+
+As a user, I want to know if I can place buildings
+Acceptance Criteria:
+- [ ] Show building next to mouse pointer.
+- [ ] Display error if the placement is invalid.
+- [ ] Make the buildings cost resources to be placed
+
+As a user, I want to know what resources I have
+Acceptance Criteria:
+- [ ] Create a GUI that reflects the current amount of resources
+
+As a user, I want to know what buildings I can build
+Acceptance Criteria:
+- [ ] Display the available buildings in the GUI.
+- [ ] Disable the unavailable building due to lack of resources. 
+
+As a user, I want to be able to also navigate the world with the mouse.
+Acceptance Criteria:
+- [ ] Move the camera when the (middle?) mouse button is pressed and held, in the style of moving paper sheet. 
+
+As a user I want buildings to cost resources.
+Acceptance Criteria:
+- [ ] Require resources to build a building.
+- [ ] Remove the spent resources from the player inventory.
+- [ ] Show this information in some elegant way when trying to build a building.
+
+As a user, I want to be able to upgrade buildings.
+Acceptance Criteria:
+- [ ] Gui for upgrading buildings (button when the build is pressed?)
+- [ ] Some visual change (perhaps).
+- [ ] Some improvement in the building's functionality.
+
+As a user, I want finite resources to be able to deplete.
+Acceptance Criteria:
+- [ ] Add or make some resources finite.
+- [ ] When the resource depletes, remove the ability to extract more from it.
+- [ ] Remove the resource from the world when depleted.
+
+As a user, I want there to be a home building.
+
+Acceptance Criteria:
+- [ ] Add building home.
+- [ ] Add functionality for Home to house population.
+
+As a user, I want to start with a home.
+Acceptance Criteria:
+- [ ] Decide on starting location for the home.
+- [ ] Add the home to the end of new world generation.
 ### 2.2 User Interface
 
 ![Initial User Interface Sketch](https://lh3.googleusercontent.com/6x6qPHh29CY4fU1a4qvuzWVFejRle9cPjJLVwIIpeD-wyL78-fyD_T3io8W5ETfGh-gFpWe9Ub8QFepiZ578bq-F9HoWLyRVuqSQ31TZ9goanNwiEaeg7Wx2xeuOaDRp59gHUj3NRWR-uxKdK7iLGk6T59yM7TP0vf5qYPn9K3tL5e9bnQzG70-swFPCB5iHiuaeAZZVnQJPqWOjl1hj_-EHLJfGqw7FZyvJ2Mb7g7i30MczkVf1DiiZwGEFv4HOOU0vO_flmHUe1LLYDuq4dQfjRzfOPKAm9ZpN2JJ8FgwzG2IUhKiURb_ilprhRmyssihaOY5DUXzCaCgZaXK4CZmuEsKehVqGQw-kmJz37DKf-g1laizllIARRxwqwPCTSQtKBBkWPpoFN443Czm9DOb9qdGinSYsDX6_eaSCPZwKqRADHHYczu5gOxxLIacZyLA_yt176vtNtc3xc05NuhkO3vnPtSPAXgfJGv-b8SKjWAP8jqyn6rfyaj8WES_NDh8vOCqtai30VeCzm-GEfUAx0v1_fGUm0fT_UYUZ1nPbCqO117m2nu0g8EBmBv5Xj05M8iI-EvpDDTr-VvdDMdzOxsR5RDG4fsuqxk9pzJHSKtQkiZL-DVc_wG3bBBTodTH0IuravuTAj7osLf3IhpIWw7q9qX-mZ7xo5dt7hNzGbaW1l-__r5VKmA=w956-h717-no)
@@ -50,19 +155,18 @@ Our user stories can be found in the storyboard under the project tab in the git
 
 ### 3.1 Class responsibilities
 
-**Game** Is the main class in our project.
+**Ashley**: External framework.
 
-**World** Is the world in the project that holds, among other things, all our tiles.
+**AshleyFacade**: A class that will be used for all communication with the Ashley framework.
 
-**Player** Possibly not a class that will exists depending on implementation, holds a reference to the information that 
-belongs to the player.
+**Game**: Class that contains the Main method and will initialize and run the entire project.
 
-**Inventory** Holds all the players saved up resources.
+**Component**: Base class to all our components, a component is the class that holds only data, generally only a few variables, getters and setters.
 
-**Population** One of the more special resources as it will be used to make buildings function among other things.
+**Entity**: Base class to all our entities, an entity simply holds together several components.
 
-**Resource** Some resource in the world such as wood, stone, water, population.
+**System**: Base class to all our systems, a system either manipulates or uses the component data.  
 
-**Tile** A simple square in the world (the tiles will make up our actual world) .
+**AEntityFactory**: An abstract class that will be the parent of all other entity factories. 
 
-**Construction** Something that can be built on top of a tile such as a road or a building.
+**Factories**: A package containing all our entity factories (for example, BuildingEntityFactory).
