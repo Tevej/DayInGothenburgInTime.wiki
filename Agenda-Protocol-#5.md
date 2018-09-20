@@ -36,7 +36,7 @@ We can try to always work in separate branches, but we'll use common sense, ever
 
 **Everyone that is available:** Write the SDD document
 
-**Vidde: ** Wanted to look at STAN a bit
+**Vidde:** Wanted to look at STAN a bit
 
 ### Stuff to ask our mentor next meeting:
 
