@@ -1,14 +1,14 @@
 Group: Tevej
 
-Date: 9/20
+Date: 20/9-2018
 
 Chair: Vidar Magnusson
 
 Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Erik Jergeus, Jacob Pedersen
 
-## Objectivies
-
 ## Reports from previous meeting
+
+## Objectivies
 
 ## Discussion items
 
