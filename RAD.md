@@ -50,22 +50,19 @@ Our user stories can be found in the storyboard under the project tab in the git
 
 ### 3.1 Class responsibilities
 
-**Ashley**: External framework.
+**Game** Is the main class in our project.
 
-**AshleyFacade**: A class that will be used for all communication with the Ashley framework.
+**World** Is the world in the project that holds, among other things, all our tiles.
 
-**Game**: Class that contains main method and will initialize and run the entire project.
+**Player** Possibly not a class that will exists depending on implementation, holds a reference to the information that 
+belongs to the player.
 
-**Component**: Base class to all our components, a component is the class that holds only data, generally only a few variables, getters and setters.
+**Inventory** Holds all the players saved up resources.
 
-**Entity**: Base class to all our entities, an entity simply holds together several components.
+** Population** One of the more special resources as it will be used to make buildings function among other things.
 
-**System**: Base class to all our systems, a system either manipulates or uses the component data.  
+**Resource** Some resource in the world such as wood, stone, water, population.
 
-**AEntityFactory**: An abstract class that will be the parent of all other entity factories. 
+**Tile** A simple square in the world (the tiles will make up our actual world) .
 
-**Factories**: A package containing all our entity factories (for example, BuildingEntityFactory).
-
-
-
-Hejsan, får vi merge-konflikt nu??
+**Construction** Something that can be built on top of a tile such as a road or a building.
