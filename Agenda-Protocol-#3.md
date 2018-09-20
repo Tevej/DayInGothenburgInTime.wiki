@@ -1,6 +1,9 @@
 Group: Tevej
-Date: 9/13
+
+Date: 13/9-2018
+
 Chair: Jacob Pedersen
+
 Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson
 
 Erik Jergeus is absent because of sickness.
