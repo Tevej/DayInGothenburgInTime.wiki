@@ -1,14 +1,25 @@
  Facilitator:
+
 Erik Jergéus
+
 Participants:
+
 Erik Jergéus, Jacob Pedersen, Vidar Magnusson, Theodor Angergård, 
+
 Eric Carlsson
+
 Date:
+
 8/9-2018
+
 Meeting Protocol / Agenda
+
 Group meeting for group 11, Proximity
+
 §1 Discussion
+
 Choose Game
+
 Clicker based (Clicker Heroes - Clicker Heroes/Adventure Capitalist)
 * Discuss in depth what the project will be
 * * Game-Mechanics
