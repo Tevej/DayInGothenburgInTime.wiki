@@ -1,6 +1,6 @@
 Group: Tevej
 
-Date: 9/18
+Date: 18/9-2018
 
 Chair: Vidar Magnusson
 
