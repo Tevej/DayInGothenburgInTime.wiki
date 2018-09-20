@@ -59,7 +59,7 @@ belongs to the player.
 
 **Inventory** Holds all the players saved up resources.
 
-** Population** One of the more special resources as it will be used to make buildings function among other things.
+**Population** One of the more special resources as it will be used to make buildings function among other things.
 
 **Resource** Some resource in the world such as wood, stone, water, population.
 
