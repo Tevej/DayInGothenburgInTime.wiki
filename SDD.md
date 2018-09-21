@@ -55,17 +55,29 @@ _Try to identify abstraction layers._
 _Think about concurrency issues._
 
 If your application is a standalone then:
+
     Describe how MVC is implemented
+
     Describe your design model (which should be in one package and build on the domain model)
+
     Give a class diagram for the design model.
+
 otherwise:
+
     MVC and domain model described at System Architecture
+
     Diagrams
+
     Dependencies (STAN or similar)
+
     UML sequence diagrams for flow.
+
 Quality
+
     List of tests (or description where to find the test)
+
     Quality tool reports, like PMD (known issues listed here)
+
 NOTE: Each Java, XML, etc. file should have a header comment: Author, responsibility, used by ..., uses ..., etc.
 
 ### 2.3 ‘next component’
