@@ -6,9 +6,9 @@
 
 ### 1 Introduction
 
-General info. What is this? What does it describe?
+_General info. What is this? What does it describe?_
 
-This System Design Document will explain the the inner workings and architecture of our project.
+This System Design Document will explain the the inner workings and architecture of our project. 
 
 ### 1.1 Definitions, acronyms, and abbreviations
 Buildings - A building in the game, exists at some position and have some functionality (such as gather a resource).
@@ -19,49 +19,54 @@ The Game - DayInGothenburgInTime by Tevej
 
 ## 2 System architecture
 
-The most overall, top level description of the system. Which (how many) machines are involved?
+_The most overall, top level description of the system. Which (how many) machines are involved?_
 
 The game is a single-system application running on the users system.
 
-What are the system components, and what are they responsible for?
+_What are the system components, and what are they responsible for?_
 
-Show the dependency between the different system components.
+_Show the dependency between the different system components._
 
-Describe the high level overall flow of some use stories.
+_Describe the high level overall flow of some use stories._
 
-Describe how to start and stop the system.
+_Describe how to start and stop the system._
 
 Java program.javac
 
-Any general principles in application? Flow, creations, . . .‘
+_Any general principles in application? Flow, creations, . . .‘_
 The application is built upon how resources and buildings interact. The base principle is that buildings cost resources to construct and then generate resources, so that more can be built. The buildings either gather resources from the world or simply increase how much you have of a resource (e.g. a “Home” building increases the amount of “population” in the world).
  
 ## 2.1 Subsystem decomposition
-Describe in this section each identified system component (that you have imple-
-mented).
+_Describe in this section each identified system component (that you have imple-_
+_mented)._
 
 ## 2.2 ‘first component’
 
-What is this component responsible for and what does it do.
-Divide the component into subsystems (packages) and describe their responsibil-
-ities. Draw an UML package diagram for the top level. Describe the interface and
-dependencies between the packages. Try to identify abstraction layers. Think about
-concurrency issues.
+_What is this component responsible for and what does it do._
+
+_Divide the component into subsystems (packages) and describe their responsibilities._
+
+_Draw an UML package diagram for the top level._
+
+_Describe the interface and dependencies between the packages._
+
+_Try to identify abstraction layers._
+
+_Think about concurrency issues._
 
 If your application is a standalone then:
-Describe how MVC is implemented
-Describe your design model (which should be in one package and build on the domain model)
-Give a class diagram for the design model.
+    Describe how MVC is implemented
+    Describe your design model (which should be in one package and build on the domain model)
+    Give a class diagram for the design model.
 otherwise:
-MVC and domain model described at System Architecture
-Diagrams
-Dependencies (STAN or similar)
-UML sequence diagrams for flow.
+    MVC and domain model described at System Architecture
+    Diagrams
+    Dependencies (STAN or similar)
+    UML sequence diagrams for flow.
 Quality
-List of tests (or description where to find the test)
-Quality tool reports, like PMD (known issues listed here)
-NOTE: Each Java, XML, etc. file should have a header comment: Author, responsi-
-bility, used by ..., uses ..., etc.
+    List of tests (or description where to find the test)
+    Quality tool reports, like PMD (known issues listed here)
+NOTE: Each Java, XML, etc. file should have a header comment: Author, responsibility, used by ..., uses ..., etc.
 
 ### 2.3 ‘next component’
 
