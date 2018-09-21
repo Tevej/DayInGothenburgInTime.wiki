@@ -35,11 +35,11 @@ The project is a simulation/strategy game where the user can build buildings, ga
 ### 2.1 User Stories
 
 As a user, I want to be able to start the application:
-Acceptance Criteria:
+  Acceptance Criteria:
 - [ ] Start the application.
 
 As a user, I want to be able to see the world:
-Acceptance Criteria:
+  Acceptance Criteria:
 - [ ] Create the world.
 - [ ] Decide on world geography.
 - [ ] Create the world tiles.
