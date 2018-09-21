@@ -1,8 +1,8 @@
-#System design document for DayInGothenburgInTime
+# System design document for DayInGothenburgInTime
 
-###Theodor Angergård, Eric Carlsson, Erik Jergéus, Vidar Magnusson, Jacob Pedersen
-###2018-09-21
-###Version 0.1
+### Theodor Angergård, Eric Carlsson, Erik Jergéus, Vidar Magnusson, Jacob Pedersen
+### 2018-09-21
+### Version 0.1
 1 Introduction
 General info. What is this? What does it describe?
 ---
