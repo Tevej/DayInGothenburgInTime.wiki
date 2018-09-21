@@ -3,11 +3,17 @@
 ### Theodor Angergård, Eric Carlsson, Erik Jergéus, Vidar Magnusson, Jacob Pedersen
 ### 2018-09-21
 ### Version 0.1
-1 Introduction
+
+### 1 Introduction
+
 General info. What is this? What does it describe?
+
 ---
+
 This System Design Document will explain the the inner workings and architecture of our project.
+
 ---
+
 1.1 Definitions, acronyms, and abbreviations
 Buildings -
 Resources - A main part of the application which is needed to create buildings
