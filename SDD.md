@@ -19,7 +19,7 @@ The Game - DayInGothenburgInTime by Tevej
 
 ## 2 System architecture
 
-_The most overall, top level description of the system. Which (how many) machines are involved?_
+_The most overall, top level description of the system._
 
 The game is a single-system application running on the users system.
 
@@ -27,14 +27,14 @@ _What are the system components, and what are they responsible for?_
 
 _Show the dependency between the different system components._
 
-_Describe the high level overall flow of some use stories._
+_Describe the high level overall flow of some user stories._
 
 _Describe how to start and stop the system._
 
-Java program.javac
+Java program.javac and alt+F4
 
 _Any general principles in application? Flow, creations, . . .‘_
-The application is built upon how resources and buildings interact. The base principle is that buildings cost resources to construct and then generate resources, so that more can be built. The buildings either gather resources from the world or simply increase how much you have of a resource (e.g. a “Home” building increases the amount of “population” in the world).
+The application is built upon how resources and buildings interact. The base principle is that buildings cost resources to construct and then generate resources, so that more can be built. The buildings either gather resources from the world or simply increase how much you have of a resource (e.g. a “Home” building increases the amount of “population” in the world). Furthermore, buildings can be upgraded to be enhanced, either incrementally or by adding new functionality. There are a few different types of resources, infinite, finite and renewable. Finite resources are removed from the map when depleted and there is no way of adding more to the world. Renewable resources also disappear when depleted but can be reintroduced to the world through buildings. Infinite resources cant be depleted.
  
 ## 2.1 Subsystem decomposition
 _Describe in this section each identified system component (that you have imple-_
