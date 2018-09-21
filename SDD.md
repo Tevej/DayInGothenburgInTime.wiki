@@ -40,7 +40,7 @@ The application is built upon how resources and buildings interact. The base pri
 Describe in this section each identified system component (that you have imple-
 mented).
 
-##2.2 ‘first component’
+## 2.2 ‘first component’
 
 What is this component responsible for and what does it do.
 Divide the component into subsystems (packages) and describe their responsibil-
