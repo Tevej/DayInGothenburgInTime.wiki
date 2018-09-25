@@ -50,29 +50,19 @@ How does view and model work together?
 
 ## Outcomes
 
+Move Tuesday 10-12 meeting to Monday 13-15
 
+Starting next week we move Thursday Lunch meeting to Friday Lunch meeting
+
+Wednesday 15-17 we do code
 
 When start user stories, think in small tasks/issues
 
 ## Assignments
 
-: Move Ashley package into model
+Move Ashley package into model
 
 **Vidde:** Add ignore to find bugs on factory stuff
-
-
-
-**Vidde** changes Travis notifications to only post error on failed builds
-
-**Vidde & LP:** Write more user stories
-
-**Vidde & LP:** Move user stories to RAD
-
-**Jerge & Portals:** Create UML-diagram
-
-**Everyone that is available:** Write the SDD document
-
-**Vidde:** Wanted to look at STAN a bit
 
 ### Stuff to ask our mentor next meeting:
 
