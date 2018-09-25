@@ -12,7 +12,7 @@ Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Erik Jergeus, 
 
 ## Objectivies
 
-
+Deicide what to be done until next assistant meeting.
 
 ## Discussion items
 
