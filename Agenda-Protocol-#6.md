@@ -8,15 +8,33 @@ Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Erik Jergeus, 
 
 ## Reports from previous meeting
 
+Travis has correct notification settings
 
+Written more user stories and fixed a bit on the existing
+
+The user stories in RAD should be written with correct formalia
+
+UML is kinda fixed, should be updated though
+
+SDD has been worked on
+
+STAN has been installed on Vidde's computer
 
 ## Objectivies
 
 Deicide what to be done until next assistant meeting.
 
+
+
 ## Discussion items
 
 Change meeting time
+
+Next time we program
+
+What we have left on model base
+
+How does view and model work together?
 
 ## Outcomes
 
