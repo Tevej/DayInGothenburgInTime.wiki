@@ -1,15 +1,28 @@
 Group: Tevej
 
-Date: xx/9-2018
+Date: 27/9-2018
 
 Chair: Vidar Magnusson
 
 Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Erik Jergeus, Jacob Pedersen
 
 ## Reports from previous meeting
+We have moved ashley into the model.
+Vidde has not looked up ignores in findbugs
+
+Vidde has made a UML and some view parts that was later scrapped
+Jerge has created a bunch of textures
+LP has helped Jerge and Vidde with their stuff.
+Jacob has started added tests with JUnit.
+Theodor has added a bunch of View stuff.
+
 ## Objectivies
 
 ## Discussion items
+
+Our workflow.
+
+How does the view look currently? (Portals?)
 
 remove lambda (arrow functions)
 
