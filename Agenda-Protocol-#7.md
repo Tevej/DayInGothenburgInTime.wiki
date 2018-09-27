@@ -10,11 +10,11 @@ Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Erik Jergeus, 
 *We have moved ashley into the model.
 *Vidar has not looked up ignores in findbugs
 
-*Vidar has made a UML and some view parts that was later scrapped
-*Erik has created a bunch of textures
-*Eric has helped Jerge and Vidde with their stuff.
-*Jacob has started added tests with JUnit.
-*Theodor has added a bunch of View stuff.
+* Vidar has made a UML and some view parts that was later scrapped
+* Erik has created a bunch of textures
+* Eric has helped Jerge and Vidde with their stuff.
+* Jacob has started added tests with JUnit.
+* Theodor has added a bunch of View stuff. (Texture rendering and GUI)
 
 ## Objectivies
 
