@@ -21,15 +21,20 @@ Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Erik Jergeus, 
 ### Our workflow
 Every time a merge is made into develop the UML should be updated accordingly.
 
-### How does the view look currently? (Portals?)
-
+### How does the view look currently? (Theodor?)
+Theodor will go through what he has done after the meeting.
 
 ### remove lambda (arrow functions)
+Theodor is way too attracted to arrow functions, the rest of the group considers them unreadable.
 
 ## Outcomes
+* Remove arrow functions.
+* Start working in sprints.
 
 ## Assignments
 * Theodor will remove the "instanceof" in EntityManager
+* Eric and Theodor will get the camera moving.
+* Jacob and maybe someone else will work on the SDD
 
 ### Stuff to ask our mentor next meeting:
 
