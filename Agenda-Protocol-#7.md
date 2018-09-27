@@ -18,11 +18,13 @@ Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Erik Jergeus, 
 
 ## Discussion items
 
-Our workflow.
+### Our workflow
+Every time a merge is made into develop the UML should be updated accordingly.
 
-How does the view look currently? (Portals?)
+### How does the view look currently? (Portals?)
 
-remove lambda (arrow functions)
+
+### remove lambda (arrow functions)
 
 ## Outcomes
 
