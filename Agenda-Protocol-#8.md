@@ -8,7 +8,15 @@ Participants: Theodor Angergård, Eric Carlsson, Vidar Magnusson, Erik Jergeus, 
 
 ## Reports from previous meeting
 
+Portals: helped LP
 
+LP: Started implementation of input
+
+Jerge: Done gathering system
+
+PI: Tried to test buildbuildingsystem
+
+Vidde: Added buildings, fixed view so it doesn't render in random order.
 
 ## Discussion items
 
