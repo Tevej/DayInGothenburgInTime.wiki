@@ -19,12 +19,12 @@ Update UML
 Peer review Code  
 
 ## Outcomes
-Code: We shall not code after Thursday, try to not add any new big features.  
+- Code: We shall not code after Thursday, try to not add any new big features.  
 - GUI for time multiplier. And add a higher multiplier on a new button, for example x5, x20  
 - Remove instanceof  
-UML: Add UML whenever u do something, and we shall double check after Thursday  
-Copy paste all documents into a separate folder for final "inlämning"  
-LP book sale for tomorgon Code Review  
+- UML: Add UML whenever u do something, and we shall double check after Thursday  
+- Copy paste all documents (including Agenda Protocols) into a separate folder for final "inlämning"  
+- LP book sale for tomorgon Code Review  and torsday lunch 
 
 ## Assignments
 Vidde: Remove instanceof  
