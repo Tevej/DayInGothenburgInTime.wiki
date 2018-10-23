@@ -1,6 +1,6 @@
 # Do the design and implementation follow design principles?
-## Does the project use a consistent coding style?
-### Yes, the files looks like they have a similar structure
+* Does the project use a consistent coding style?
+* * Yes, the files looks like they have a similar structure
 ## Is the code reusable?
 ### The use of low cohesion, high coupling makes it more reusable
 ### Partly:
