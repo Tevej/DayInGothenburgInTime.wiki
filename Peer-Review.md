@@ -49,3 +49,6 @@ MODEL:
 #+ Specific Components are loaded dynamically into the game.
 #- Storage has the responsibility to: Write to files, read files, serialize and deserialize to JSON
 ##- Could be set into for example 2 classes, where one handles read/write files and one (de)serializes JSON. File handling should probably be in the controller.
+
+
+# JavaFX dialogs such as file chooser and optional is instantiated in the controller, this is a problem since for example the text on buttons and labels are set in the controller.
