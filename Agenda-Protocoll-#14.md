@@ -6,16 +6,16 @@ Chair: Vidar Magnusson
 Participants: Eric Carlsson, Vidar Magnusson, Erik Jergeus, Theodor Angergård, Jacob Pedersen
 
 ## Reports from previous meeting
-Everyone: Peer review.
-Portals: Functional Decomposition (/composition).
-Jerge: Time Controls GUI, write on the report.
-LP: A bit of report writing.
-PI: a bit of report writing.
+- Everyone: Peer review.
+- Portals: Functional Decomposition (/composition).
+- Jerge: Time Controls GUI, write on the report.
+- LP: A bit of report writing.
+- PI: a bit of report writing.
 
 ## Objectivies
-Are we done coding?
-Go through user stories.
-Update the design model.
+- Are we done coding?
+- Go through user stories.
+- Update the design model.
 - Take a final look at the domain model.
 - Properly write down the peer review in the report.
 - Make sure the report is up to date with the current code.
